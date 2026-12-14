@@ -1,3 +1,5 @@
+# To Access CIP-POOL
+
 FAU's "Computer-Investitions-Programm" (CIP) provides over 250 computer workstations, including GPU-equipped systems, for educational and research purposes. Remote access enables students and researchers to use these resources conveniently. Detailed instructions are available in the [official slide](https://www.ai.study.fau.eu/files/2021/10/cip-informatik-en_.pdf).
 
 ### Steps to Access the CIP-Pool Remotely
